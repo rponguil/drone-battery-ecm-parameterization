@@ -4,9 +4,9 @@ title: "Code and processed data for: Parameterizing Equivalent Circuit Battery M
 authors:
   - given-names: Ronald
     family-names: Ponguillo-Intriago
+    affiliation: "Facultad de Ciencias Matemáticas y Físicas, Universidad de Guayaquil"
     orcid: "https://orcid.org/0000-0002-7554-8367"
 version: "1.0.0"
-date-released: "2026-12-09"
 license: MIT
 repository-code: "https://github.com/rponguil/drone-battery-ecm-parameterization"
 abstract: >-
