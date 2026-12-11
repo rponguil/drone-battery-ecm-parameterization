@@ -1,0 +1,33 @@
+# Large third-party raw data: fetched with scripts/download_data.py, never committed
+data/raw/dji_m300_flight/*.csv
+data/raw/battery_evtol/*.csv
+data/raw/battery_evtol/*.txt
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Training/benchmark caches (regenerable; see README)
+*_checkpoint.pt
+_bench_*.pkl
+_mc_*.pkl
+_drl_policy.pt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# LaTeX build artefacts (the manuscript is not part of this repository)
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz

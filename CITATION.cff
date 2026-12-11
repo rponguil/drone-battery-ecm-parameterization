@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the associated article."
+title: "Code and processed data for: Parameterizing Equivalent Circuit Battery Models for Emergency Drone Route Planning: Cell Identification, Pack Scaling, and Flight-Level Validation"
+authors:
+  - given-names: Ronald
+    family-names: Ponguillo-Intriago
+    orcid: "https://orcid.org/0000-0002-7554-8367"
+version: "1.0.0"
+date-released: "2026-12-09"
+license: MIT
+repository-code: "https://github.com/rponguil/drone-battery-ecm-parameterization"
+abstract: >-
+  Identification and validation of a 1-RC equivalent-circuit battery model, and of its lumped-resistance form for route planning, for a DJI M300 RTK (12S, two TB60 packs), from the CMU eVTOL cell dataset and public M300 flight telemetry.
+preferred-citation:
+  type: article
+  title: "Parameterizing Equivalent Circuit Battery Models for Emergency Drone Route Planning: Cell Identification, Pack Scaling, and Flight-Level Validation"
+  authors:
+  - given-names: Ronald
+    family-names: Ponguillo-Intriago
+    orcid: "https://orcid.org/0000-0002-7554-8367"
+  journal: "Applied Energy (Elsevier)"
+  year: 2026
+  notes: "Submitted."

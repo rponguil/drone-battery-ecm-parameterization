@@ -1,0 +1,163 @@
+{
+  "segment_m": 4000.0,
+  "v_cruise_m_s": 11.0,
+  "dt_s": 363.6363636363636,
+  "P_W": 863.285852,
+  "Q_Ah": 11.87,
+  "R_lumped_Ohm": 0.10898636946775506,
+  "V_nom_V": 44.86010843993464,
+  "z_min": 0.15,
+  "table6": [
+    {
+      "z0": 0.9,
+      "dz_A": 0.1638,
+      "dz_C": 0.1585,
+      "error_A_vs_C_pct": 3.3,
+      "pack_exhausted": false,
+      "seconds_completed": 363.6
+    },
+    {
+      "z0": 0.7,
+      "dz_A": 0.1638,
+      "dz_C": 0.1674,
+      "error_A_vs_C_pct": -2.2,
+      "pack_exhausted": false,
+      "seconds_completed": 363.6
+    },
+    {
+      "z0": 0.5,
+      "dz_A": 0.1638,
+      "dz_C": 0.1767,
+      "error_A_vs_C_pct": -7.3,
+      "pack_exhausted": false,
+      "seconds_completed": 363.6
+    },
+    {
+      "z0": 0.3,
+      "dz_A": 0.1638,
+      "dz_C": 0.1945,
+      "error_A_vs_C_pct": -15.8,
+      "pack_exhausted": false,
+      "seconds_completed": 363.6
+    },
+    {
+      "z0": 0.2,
+      "dz_A": 0.1638,
+      "dz_C": 0.2,
+      "error_A_vs_C_pct": -18.1,
+      "pack_exhausted": true,
+      "seconds_completed": 341.0
+    }
+  ],
+  "crossing_z0": 0.785,
+  "resistance_band": {
+    "adopted": {
+      "R_pack_mOhm": 109.0,
+      "V_nom": 44.86,
+      "errors_pct": {
+        "0.9": 3.3,
+        "0.5": -7.3,
+        "0.3": -15.8,
+        "0.2": -18.1
+      },
+      "exhaustion_s_at_0.2": 341.0
+    },
+    "rpt1_mean": {
+      "R_pack_mOhm": 130.7,
+      "V_nom": 44.86,
+      "errors_pct": {
+        "0.9": 2.3,
+        "0.5": -8.4,
+        "0.3": -17.1,
+        "0.2": -18.1
+      },
+      "exhaustion_s_at_0.2": 335.0
+    },
+    "rpt1_high": {
+      "R_pack_mOhm": 150.1,
+      "V_nom": 44.86,
+      "errors_pct": {
+        "0.9": 1.5,
+        "0.5": -9.5,
+        "0.3": -18.3,
+        "0.2": -18.1
+      },
+      "exhaustion_s_at_0.2": 329.0
+    }
+  },
+  "table7": [
+    {
+      "segment": 1,
+      "z_in": 0.6413,
+      "dz_A": 0.1638,
+      "dz_C": 0.1698,
+      "z_out": 0.4715
+    },
+    {
+      "segment": 2,
+      "z_in": 0.4715,
+      "dz_A": 0.1638,
+      "dz_C": 0.1784,
+      "z_out": 0.2931
+    },
+    {
+      "segment": 3,
+      "z_in": 0.2931,
+      "dz_A": 0.1638,
+      "dz_C": 0.1954,
+      "z_out": 0.0977
+    }
+  ],
+  "table7_z0_model_A": 0.6413,
+  "table7_arrival_model_C": 0.0977,
+  "table7_deficit_soc": 0.0523,
+  "table7_deficit_mAh": 620.9,
+  "table7_deficit_pct_of_reserve": 34.9,
+  "table7_z0_needed_model_C": 0.6836,
+  "planner_voltage": {
+    "OCV(0.5), adopted": {
+      "V_nom": 44.86,
+      "crossing_z0": 0.785,
+      "errors_pct": {
+        "0.9": 3.3,
+        "0.5": -7.3,
+        "0.3": -15.8,
+        "0.2": -18.1
+      }
+    },
+    "mean OCV": {
+      "V_nom": 44.055,
+      "crossing_z0": 0.717,
+      "errors_pct": {
+        "0.9": 5.2,
+        "0.5": -5.6,
+        "0.3": -14.3,
+        "0.2": -16.6
+      }
+    },
+    "TB60 nameplate": {
+      "V_nom": 46.167,
+      "crossing_z0": 0.884,
+      "errors_pct": {
+        "0.9": 0.4,
+        "0.5": -10.0,
+        "0.3": -18.2,
+        "0.2": -20.4
+      }
+    }
+  },
+  "sensitivity": {
+    "cruise power 809 W (IDLE_HOVER median)": {
+      "error_0.3_pct": -15.0,
+      "exhaustion_s_at_0.2": null,
+      "error_0.2_pct": -22.7,
+      "arrival_z_at_0.2": 0.0016
+    },
+    "N_P = 3.80": {
+      "error_0.3_pct": -16.1,
+      "exhaustion_s_at_0.2": 339.0,
+      "error_0.2_pct": null,
+      "arrival_z_at_0.2": null
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "model": "ESC-1RC; the routing model uses the steady-state resistance R0+R1 (paper Sec. 4.3)",
+  "reference": "Plett (2015) BMS Vol.1",
+  "cell_dataset": "CMU eVTOL VAH27 (Bills et al. 2023 Sci.Data 10:344)",
+  "cell_paper_doi": "10.1038/s41597-023-02180-5",
+  "cell_dataset_doi": "10.1184/R1/14226830",
+  "flight_dataset": "Grigoriou et al. 2024, Zenodo 13682870",
+  "flight_doi": "10.5281/zenodo.13682870",
+  "cell": {
+    "type": "Sony-Murata 18650 VTC-6",
+    "Q_mAh_measured_RPT": 3119.87442658419,
+    "Q_mAh_datasheet_nominal": 3120.0,
+    "R0_Ohm": 0.010680331346537742,
+    "R0_std_Ohm": 4.1404439987192986e-05,
+    "R0_n_transitions": 49,
+    "R0_source": "Ns=4->5 mission transitions before RPT 2, validation block excluded",
+    "R1_Ohm": 0.025648458476047277,
+    "tau1_s": 23.324283990313937,
+    "tau1_source": "relaxation of the two C/50 steps of RPT 1, mean",
+    "R_lumped_Ohm": 0.03632878982258502,
+    "R_lumped_source": "R0 + R1 fitted on the mission cruise blocks before RPT 2, validation block excluded",
+    "R_ocv_correction_Ohm": 0.043554694259575505,
+    "R_ocv_correction_source": "R(inf) of the two C/50 relaxation steps of RPT 1, mean",
+    "R_rpt1_steps_Ohm": [
+      0.037077287392557536,
+      0.050032101126593474
+    ],
+    "R_rpt2_mean_Ohm": 0.036614568062971364,
+    "ageing": {
+      "R0_pearson_r_vs_time": 0.988113431776,
+      "R1_apparent_pearson_r_vs_time": 0.9964898621046503,
+      "R1_apparent_pearson_r_vs_cycleNumber_label": 0.11402757898353018,
+      "Rinf_Ns4_RPT1_to_RPT13_mOhm": [
+        50.032101126593474,
+        58.46389929146153
+      ],
+      "Rinf_Ns6_RPT1_to_RPT13_mOhm": [
+        37.07728739255754,
+        46.259262598603186
+      ]
+    },
+    "ocv_soc_anchors": [
+      0.0,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.3,
+      0.407,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "ocv_v_anchors": [
+      2.5739072055206975,
+      2.9873016221298947,
+      3.147882881125812,
+      3.260456383990469,
+      3.353470992110897,
+      3.526335102258491,
+      3.6503734556376637,
+      3.7383423699945535,
+      3.825787851320192,
+      3.8995098541512476,
+      4.02489241155115,
+      4.083803728763906,
+      4.179639171011821
+    ],
+    "ocv_source": "first full RPT discharge (C/5, 4.2V->2.5V), IR-corrected with R_ocv_correction",
+    "ocv_interp_method": "PCHIP",
+    "V_nom_V": 3.7383423699945535
+  },
+  "pack_12S_2packs": {
+    "platform": "DJI M300 RTK / 2 x TB60",
+    "config": "12 cells in series; 4 capacity-equivalent parallel branches of the modelled cell",
+    "N_S": 12,
+    "N_packs": 2,
+    "N_P_cell_branches": 4,
+    "N_P_capacity_ratio": 3.8046403082305873,
+    "resistance_scaling": "R_pack = R_cell * N_S / N_P",
+    "Q_mAh": 11870.0,
+    "Q_Ah": 11.87,
+    "R0_only_Ohm": 0.032040994039613226,
+    "R_lumped_Ohm": 0.10898636946775506,
+    "V_nom_V": 44.86010843993464,
+    "V_max_V": 50.15567005214184,
+    "V_min_V": 30.88688646624837,
+    "substitute_cell_note": "The modelled cell is the VTC-6, charged to 4.2 V; the TB60's rated 52.8 V over 12 cells is 4.4 V per cell.",
+    "E_Wh": 532.4894871820242,
+    "E_Wh_ocv_integral": 522.9304818660349
+  },
+  "multirotor": {
+    "takeoff_mass_kg": 6.770999985933304,
+    "n_rotors": 4,
+    "r_rotor_m": 0.2665,
+    "P_hover_ideal_W": 366.0981572373651,
+    "P_hover_measured_W": 808.62976,
+    "P_cruise_used_W": 863.285852,
+    "P_cruise_n_samples": 136,
+    "P_cruise_n_seconds": 28,
+    "P_cruise_flights": [
+      1,
+      2,
+      8,
+      18
+    ],
+    "P_cruise_source": "M300 telemetry, median power in the 10-12 m/s groundspeed bin"
+  }
+}
